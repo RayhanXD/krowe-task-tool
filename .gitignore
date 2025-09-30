@@ -3,7 +3,7 @@ all_task_data/*.md
 all_task_data/**/*.md
 
 # Ignore the entire all_task_data directory (alternative approach)
-# all_task_data/
+all_task_data/
 
 # Optional: Ignore generated output files if you don't want to track them
 # *.json
