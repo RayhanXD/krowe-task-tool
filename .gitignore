@@ -1,0 +1,63 @@
+# Ignore all markdown files in the all_task_data directory
+all_task_data/*.md
+all_task_data/**/*.md
+
+# Ignore the entire all_task_data directory (alternative approach)
+# all_task_data/
+
+# Optional: Ignore generated output files if you don't want to track them
+# *.json
+# *.csv
+# markdown_content_*.json
+# markdown_content_*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
